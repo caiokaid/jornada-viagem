@@ -12,6 +12,19 @@
     --text-secondary-color: #FFFFFF;
 }
 
-h1 {
-    color: var(--button-primary-color);
+@font-face {
+    font-family: Montserra;
+    src: url(/jornada-viagem/fontes/Montserrat-VariableFont_wght.ttf);
+    font-style: normal;
+    font-display: swap;
+}
+
+:root{
+    --title-weight: 700;
+    --text-weight: 400;
+    --menu-text-weight: 500;
+}
+h1{
+    font-family: 'Montserra', sans-serif;
+    font-weight: var(--title-weight);
 }
