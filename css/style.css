@@ -1,0 +1,30 @@
+:root{
+    --background-primary-color: #ffffff;
+    --background-secondary-color: #f5f5f5;
+    --background-tertiary-color: #000000;
+}
+:root{
+    --button-primary-color: #BF0101;
+    --button-secondary-color: #B81515;
+}
+:root{
+    --text-primary-color: #222222;
+    --text-secondary-color: #FFFFFF;
+}
+
+@font-face {
+    font-family: Montserra;
+    src: url(/jornada-viagem/fontes/Montserrat-VariableFont_wght.ttf);
+    font-style: normal;
+    font-display: swap;
+}
+
+:root{
+    --title-weight: 700;
+    --text-weight: 400;
+    --menu-text-weight: 500;
+}
+h1{
+    font-family: 'Montserra', sans-serif;
+    font-weight: var(--title-weight);
+}
